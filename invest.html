@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investment Portfolio | Amira Al Dahab</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+        <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --gold-gradient: linear-gradient(135deg, #fce08a 0%, #d4af37 50%, #996515 100%);
+            --dark-bg: #000000;
+            --card-bg: #0a0a0a;
+            --border: rgba(212, 175, 55, 0.2);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--dark-bg); color: #fff; font-family: 'Inter', sans-serif; line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        h2, h3 { font-family: 'Cinzel', serif; color: var(--gold); }
+
+        /* --- NAVIGATION --- */
+        .main-nav {
+            background: rgba(0, 0, 0, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; }
+        .nav-logo a { font-family: 'Cinzel', serif; color: #fff; text-decoration: none; font-size: 1.4rem; letter-spacing: 2px; }
+        .nav-links { display: flex; list-style: none; gap: 30px; }
+        .nav-links a { color: #888; text-decoration: none; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 1px; }
+        .nav-links a.active { color: var(--gold); }
+
+        /* --- SECTION: LEGACY (CEO) --- */
+        .legacy-section { padding: 100px 0; }
+        .legacy-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+        .legacy-image-container { position: relative; border: 1px solid var(--border); padding: 15px; }
+        .legacy-image-container img { width: 100%; filter: contrast(110%); }
+        .stat-box strong { display: block; font-size: 2.5rem; font-family: 'Cinzel'; color: var(--gold); }
+        .stat-box span { font-size: 0.7rem; color: #666; text-transform: uppercase; }
+
+        /* --- SECTION: INVESTMENT STRATEGIES --- */
+        .strategies-section { padding: 80px 0; background: #050505; }
+        .strategy-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 50px; }
+        .strategy-card { background: var(--card-bg); border: 1px solid var(--border); padding: 40px; transition: 0.4s; }
+        .strategy-card:hover { transform: translateY(-10px); border-color: var(--gold); }
+        .strategy-card h3 { margin-bottom: 15px; font-size: 1.2rem; }
+        .strategy-card p { color: #888; font-size: 0.9rem; }
+
+        /* --- SECTION: SECURE VAULTING --- */
+        .vault-section { padding: 100px 0; background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('vault-bg.jpg'); background-size: cover; text-align: center; }
+        .vault-content { max-width: 800px; margin: 0 auto; }
+        .feature-list { display: flex; justify-content: center; gap: 40px; margin-top: 40px; flex-wrap: wrap; }
+        .feature-item { color: var(--gold); font-weight: bold; font-size: 0.8rem; letter-spacing: 2px; }
+
+        /* --- BUTTONS --- */
+        .gold-fill-btn {
+            background: var(--gold-gradient) !important;
+            color: #000 !important;
+            border: none !important;
+            padding: 15px 35px !important;
+            font-weight: 800 !important;
+            text-transform: uppercase !important;
+            font-size: 0.8rem !important;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        /* --- RESPONSIVENESS --- */
+        @media (max-width: 992px) {
+            .legacy-grid { grid-template-columns: 1fr; text-align: center; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="main-nav">
+        <div class="container nav-container">
+            <div class="nav-logo"><a href="index.html">AMIRA <span>AL DAHAB</span></a></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="buy.html">Buy Gold</a></li>
+                <li><a href="invest.html" class="active">Invest</a></li>
+                <li><a href="https://wa.link/9n4ybj">Contact</a></li>
+            </ul>
+            <button class="gold-fill-btn" style="padding: 10px 20px !important; margin-top: 0;">PORTAL</button>
+        </div>
+    </nav>
+
+    <section class="legacy-section">
+        <div class="container">
+            <div class="legacy-grid">
+                <div class="legacy-content">
+                    <h2 style="font-size: 3rem;">A 12-Year <br>Legacy of Trust</h2>
+                    <p style="color: #aaa; margin: 25px 0; font-size: 1.1rem;">
+                        Our CEO's 12-year journey in the gold sector has redefined physical asset management. 
+                        By combining traditional bullion expertise with modern security, we offer a sanctuary for your wealth.
+                    </p>
+                    <div style="display: flex; gap: 40px;">
+                        <div class="stat-box"><strong>12yr</strong><span>Expertise</span></div>
+                        <div class="stat-box"><strong>$1B+</strong><span>Volume</span></div>
+                    </div>
+                    <a href="https://wa.link/9n4ybj" class="gold-fill-btn">Learn More</a>
+                </div>
+                <div class="legacy-image-container">
+                    <img src="profile.jpeg" alt="Amira Al Dahab CEO">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="strategies-section">
+        <div class="container">
+            <div style="text-align: center;">
+                <span style="color: var(--gold); text-transform: uppercase; letter-spacing: 3px; font-size: 0.8rem;">Strategic Growth</span>
+                <h2 style="font-size: 2.5rem; margin-top: 10px;">Investment Pathways</h2>
+            </div>
+            
+            <div class="strategy-grid">
+                <div class="strategy-card">
+                    <h3>Capital Preservation</h3>
+                    <p>Protect your savings from currency inflation with high-purity physical gold holdings.</p>
+                </div>
+                <div class="strategy-card">
+                    <h3>Generational Wealth</h3>
+                    <p>Structured legacy planning using physical assets that transcend market cycles.</p>
+                </div>
+                <div class="strategy-card">
+                    <h3>Portfolio Diversification</h3>
+                    <p>Balance high-risk digital or stock assets with the unmatched stability of 24K bullion.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="vault-section">
+        <div class="container vault-content">
+            <h2>Secure Global Vaulting</h2>
+            <p style="color: #ccc; margin-top: 20px;">
+                Your assets are stored in world-class, LBMA-approved facilities across Dubai, Zurich, and Singapore. 
+                Fully insured by Lloyd's of London and accessible 24/7.
+            </p>
+            <div class="feature-list">
+                <div class="feature-item">✓ 100% INSURED</div>
+                <div class="feature-item">✓ BIOMETRIC ACCESS</div>
+                <div class="feature-item">✓ INDEPENDENT AUDIT</div>
+            </div>
+            <a href="https://wa.link/9n4ybj" class="gold-fill-btn">Arrange Storage</a>
+        </div>
+    </section>
+
+    <footer style="padding: 60px 0; text-align: center; border-top: 1px solid var(--border);">
+        <p style="color: #444; font-size: 0.8rem;">&copy; 2026 AMIRA AL DAHAB. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+</body>
+</html>

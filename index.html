@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amira Al Dahab | Gold & Wealth</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+</head>
+<body>
+
+    <div class="market-ticker">
+        <div class="ticker-content" id="ticker-slider">
+            <div class="ticker-item">AU 24K: <span class="up">AED 285.40 ▲</span></div>
+            <div class="ticker-item">AU 22K: <span>AED 264.15</span></div>
+            <div class="ticker-item">AU 21K: <span>AED 252.30</span></div>
+            <div class="ticker-item">AU 18K: <span>AED 216.05</span></div>
+            <div class="ticker-item">AG SILVER: <span class="up">AED 3.42 ▲</span></div>
+        </div>
+    </div>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="brand">
+                <h1>AMIRA AL DAHAB</h1>
+                <span>Gold & Wealth</span>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="buy.html">Buy Gold</a></li>
+                <li><a href="invest.html">Invest</a></li>
+                <li><a href="#market">Market Data</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="https://wa.link/9n4ybj" class="btn-login">LOGIN</a>
+                <a href="https://wa.link/9n4ybj" class="btn-cta" style="text-decoration: none; color: white;">OPEN ACCOUNT</a>
+                <div class="menu-toggle" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="video-background">
+            <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1624365168876-7916e095130c?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxleHBsb3JlLWZlZWR8MTh8fHxlbnwwfHx8fHw=">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-liquid-gold-swirling-in-slow-motion-42586-large.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2>Invest in Eternal Value</h2>
+            <p>Secure your legacy with physical gold assets. The region's premier partner for gold acquisition.</p>
+            <div class="hero-btns">
+                <button class="gold-fill">START BUYING</button>
+                <button class="gold-outline">INVESTMENT PLANS</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="market" class="market-section">
+    <div class="market-container">
+        
+        <div class="market-controls">
+            <div class="search-box">
+                <input type="text" id="productSearch" placeholder="Search gold bars..." onkeyup="searchProducts()">
+            </div>
+            <div class="live-status">
+                <span class="dot"></span> LIVE MARKET DATA (USD)
+            </div>
+        </div>
+
+        <div class="market-flex-row">
+            <div class="market-card price-card">
+                <h3>Current Rates ($/oz)</h3>
+                <div class="price-row"><span>Gold 24K</span><span class="price-val" id="live-24k">---</span></div>
+                <div class="price-row"><span>Gold 22K</span><span class="price-val" id="live-22k">---</span></div>
+                <div class="price-row"><span>Gold 21K</span><span class="price-val" id="live-21k">---</span></div>
+                <div class="price-row"><span>Gold 18K</span><span class="price-val" id="live-18k">---</span></div>
+                <p class="disclaimer">*Global XAU/USD Spot Price</p>
+            </div>
+
+            <div class="market-card calc-card">
+                <h3>Wealth Calculator</h3>
+                <div class="calc-input-group">
+                    <label>Investment Amount (USD)</label>
+                    <input type="number" id="investAmount" placeholder="Amount in $" oninput="calculateGold()">
+                </div>
+                <div class="calc-output">
+                    <p>Estimated Gold (24K):</p>
+                    <h4 id="goldResult">0.00 oz</h4>
+                </div>
+                <button class="gold-fill-btn" onclick="openPortal()">LOCK IN PRICE</button>
+            </div>
+        </div>
+
+        <div class="product-grid" id="productContainer">
+            <div class="product-item" data-name="1oz Amira Minted Bar">
+                <div class="p-visual">1 oz</div>
+                <h4>Amira Minted Bar</h4>
+                <p>24K Pure Gold (999.9)</p>
+                <button class="buy-btn">BUY NOW</button>
+            </div>
+            <div class="product-item" data-name="10oz Amira Cast Bar">
+                <div class="p-visual">10 oz</div>
+                <h4>Amira Cast Bar</h4>
+                <p>24K Pure Gold (999.9)</p>
+                <button class="buy-btn">BUY NOW</button>
+            </div>
+            <div class="product-item" data-name="1kg Institutional Brick">
+                <div class="p-visual">1 kg</div>
+                <h4>Institutional Brick</h4>
+                <p>LBMA Standard Gold</p>
+                <button class="buy-btn">ENQUIRE</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+<section id="features" class="features-section">
+    <div class="container">
+        <div class="section-title">
+            <span class="gold-tag">Excellence in Assets</span>
+            <h2>The Amira Standard</h2>
+            <div class="gold-separator"></div>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                </div>
+                <h3>Secure Vaulting</h3>
+                <p>Fully insured, high-security physical storage solutions in world-class facilities.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <path d="M12 8v4l3 3"></path>
+                    </svg>
+                </div>
+                <h3>Instant Liquidity</h3>
+                <p>Convert your gold holdings back to cash instantly at competitive global market rates.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                        <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                    </svg>
+                </div>
+                <h3>Guaranteed Purity</h3>
+                <p>Every bar is LBMA certified 24K (999.9) gold, stamped with unique serial numbers.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+<section id="portfolio" class="portfolio-section">
+    <div class="container">
+        <div class="portfolio-header">
+            <span class="gold-tag">Diversification</span>
+            <h2>Investment Tiers</h2>
+            <p>From private collectors to institutional funds, we provide the physical assets required for a balanced portfolio.</p>
+        </div>
+
+        <div class="portfolio-grid">
+            <div class="tier-card">
+                <div class="tier-image">
+                    <div class="gold-circle">AU</div>
+                </div>
+                <div class="tier-info">
+                    <h3>Minted Bullion</h3>
+                    <ul>
+                        <li>999.9 Fine Gold Bars</li>
+                        <li>Weight: 1g to 100g</li>
+                        <li>Tamper-proof Serialized Cards</li>
+                    </ul>
+                    <button class="tier-btn">VIEW SPECIFICATIONS</button>
+                </div>
+            </div>
+
+            <div class="tier-card featured-tier">
+                <div class="tier-image">
+                    <div class="gold-circle">VIP</div>
+                </div>
+                <div class="tier-info">
+                    <h3>Institutional Cast</h3>
+                    <ul>
+                        <li>LBMA Certified Cast Bars</li>
+                        <li>Weight: 1kg / 400oz</li>
+                        <li>Global Delivery & Storage</li>
+                    </ul>
+                    <button class="gold-fill-btn">ENQUIRE FOR PRICE</button>
+                </div>
+            </div>
+
+            <div class="tier-card">
+                <div class="tier-image">
+                    <div class="gold-circle">AG</div>
+                </div>
+                <div class="tier-info">
+                    <h3>Silver Reserve</h3>
+                    <ul>
+                        <li>Investment Grade Silver</li>
+                        <li>Cast & Minted Options</li>
+                        <li>Low Premium Assets</li>
+                    </ul>
+                    <button class="tier-btn">EXPLORE SILVER</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer id="contact" class="footer-section">
+    <div class="container">
+        <div class="footer-main">
+            <div class="contact-form-container">
+                <span class="gold-tag">Get in Touch</span>
+                <h3>Direct Consultation</h3>
+                <form action="https://formspree.io/f/xyklzekn" method="POST" class="contact-form">
+                    <div class="input-row">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Gmail" required>
+                    </div>
+                    <textarea name="message" placeholder="How can we assist with your gold investment?" rows="5" required></textarea>
+                    <button type="submit" class="gold-fill-btn">Send Message</button>
+                </form>
+            </div>
+
+            <div class="contact-info-boxes">
+                <div class="info-item">
+                    <h4>Email Us</h4>
+                    <a href="mailto:dahabamiraofficial@gmail.com" class="contact-link">dahabamiraofficial@gmail.com</a>
+                </div>
+                <div class="info-item">
+                    <h4>Visit the Vault</h4>
+                    <p>Gold Souk Extension, Deira, Dubai, UAE</p>
+                </div>
+                <div class="info-item">
+                    <h4>Direct Line</h4>
+                    <a href="https://wa.link/9n4ybj" class="contact-link">Click to reach up</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="brand-footer">
+                <h2>AMIRA AL DAHAB</h2>
+                <span>EST. 2026</span>
+            </div>
+            <p>&copy; 2026 Amira Al Dahab. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+

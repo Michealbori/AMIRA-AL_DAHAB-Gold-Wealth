@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asset Treasury | Amira Al Dahab</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="buy.css">
+        <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+</head>
+<body class="buy-page-theme">
+
+    <nav class="shop-nav">
+        <div class="nav-container">
+            <a href="index.html" class="back-link">← RETURN TO TREASURY</a>
+            <div class="nav-right">
+                <div class="search-wrapper">
+                    <input type="text" id="assetSearch" placeholder="Search gold assets...">
+                </div>
+                <div class="live-status">
+                    <span class="pulse"></span> LIVE SPOT: <span id="top-spot-price">$78.42/g</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="shop-wrapper">
+        <aside class="shop-sidebar">
+            <div class="calculator-card">
+                <h3>Wealth Calculator</h3>
+                <div class="calc-group">
+                    <label>Investment Amount (USD $)</label>
+                    <input type="number" id="calcInput" placeholder="e.g. 10000" oninput="calculateGold()">
+                </div>
+                <div class="calc-display">
+                    <span class="calc-label">Estimated Gold (24K):</span>
+                    <span id="calcOutput" class="calc-value">0.00g</span>
+                </div>
+                <button class="gold-fill-btn mini">LOCK IN RATE</button>
+            </div>
+        </aside>
+
+        <main class="shop-content">
+            <header class="content-header">
+                <h1>Physical Gold Reserve</h1>
+                <p>LBMA CERTIFIED • FULLY INSURED • GLOBAL VAULTING</p>
+            </header>
+
+            <div class="premium-grid">
+                <div class="asset-card">
+                    <div class="asset-top">
+                        <span class="purity">24K PURE GOLD (999.9)</span>
+                    </div>
+                    <div class="asset-visual">10G</div>
+                    <div class="asset-details">
+                        <h3>Amira Minted Bar</h3>
+                        <div class="asset-price">$795.20</div>
+                        <button class="gold-fill-btn">BUY NOW</button>
+                    </div>
+                </div>
+
+                <div class="asset-card featured">
+                    <div class="asset-top">
+                        <span class="purity">INSTITUTIONAL GRADE</span>
+                    </div>
+                    <div class="asset-visual">50G</div>
+                    <div class="asset-details">
+                        <h3>Amira Cast Bar</h3>
+                        <div class="asset-price">$3,925.50</div>
+                        <button class="gold-fill-btn">BUY NOW</button>
+                    </div>
+                </div>
+
+                <div class="asset-card">
+                    <div class="asset-top">
+                        <span class="purity">LBMA STANDARD</span>
+                    </div>
+                    <div class="asset-visual">1KG</div>
+                    <div class="asset-details">
+                        <h3>Institutional Brick</h3>
+                        <div class="asset-price">$78,420.00</div>
+                        <button class="gold-fill-btn">ENQUIRE</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        function calculateGold() {
+            // Approx USD rate per gram for 24K
+            const ratePerGram = 78.42; 
+            let amount = document.getElementById('calcInput').value;
+            let result = amount / ratePerGram;
+            document.getElementById('calcOutput').innerText = result.toFixed(2) + "g";
+        }
+    </script>
+</body>
+</html>
